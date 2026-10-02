@@ -1,0 +1,29 @@
+[
+    {
+        "model": "ItemKNN",
+        "knn_method": "item",
+        "k": 100,
+        "recall@10": 0.247,
+        "mrr@10": 0.4623,
+        "ndcg@10": 0.2834,
+        "hit@10": 0.7847,
+        "precision@10": 0.1931,
+        "model_name": "ItemKNN (k=100)"
+    },
+    {
+        "model_name": "SLIM (SLIMElastic)",
+        "recall@10": 0.275,
+        "mrr@10": 0.5231,
+        "ndcg@10": 0.3236,
+        "hit@10": 0.8123,
+        "precision@10": 0.2165
+    },
+    {
+        "model_name": "EASE",
+        "recall@10": 0.2805,
+        "mrr@10": 0.5277,
+        "ndcg@10": 0.3295,
+        "hit@10": 0.8197,
+        "precision@10": 0.2206
+    }
+]

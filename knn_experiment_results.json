@@ -1,0 +1,102 @@
+[
+    {
+        "model": "ItemKNN",
+        "knn_method": "item",
+        "k": 1,
+        "recall@10": 0.1751,
+        "mrr@10": 0.3463,
+        "ndcg@10": 0.1975,
+        "hit@10": 0.6702,
+        "precision@10": 0.1369
+    },
+    {
+        "model": "ItemKNN",
+        "knn_method": "item",
+        "k": 5,
+        "recall@10": 0.2068,
+        "mrr@10": 0.4027,
+        "ndcg@10": 0.2322,
+        "hit@10": 0.7338,
+        "precision@10": 0.1592
+    },
+    {
+        "model": "ItemKNN",
+        "knn_method": "item",
+        "k": 10,
+        "recall@10": 0.2316,
+        "mrr@10": 0.424,
+        "ndcg@10": 0.2527,
+        "hit@10": 0.7741,
+        "precision@10": 0.1748
+    },
+    {
+        "model": "ItemKNN",
+        "knn_method": "item",
+        "k": 100,
+        "recall@10": 0.247,
+        "mrr@10": 0.4623,
+        "ndcg@10": 0.2834,
+        "hit@10": 0.7847,
+        "precision@10": 0.1931
+    },
+    {
+        "model": "ItemKNN",
+        "knn_method": "item",
+        "k": 500,
+        "recall@10": 0.2354,
+        "mrr@10": 0.4575,
+        "ndcg@10": 0.2744,
+        "hit@10": 0.7561,
+        "precision@10": 0.1807
+    },
+    {
+        "model": "UserKNN",
+        "knn_method": "user",
+        "k": 1,
+        "recall@10": 0.1159,
+        "mrr@10": 0.1767,
+        "ndcg@10": 0.105,
+        "hit@10": 0.5228,
+        "precision@10": 0.0792
+    },
+    {
+        "model": "UserKNN",
+        "knn_method": "user",
+        "k": 5,
+        "recall@10": 0.1952,
+        "mrr@10": 0.3413,
+        "ndcg@10": 0.2,
+        "hit@10": 0.7094,
+        "precision@10": 0.1368
+    },
+    {
+        "model": "UserKNN",
+        "knn_method": "user",
+        "k": 10,
+        "recall@10": 0.2183,
+        "mrr@10": 0.3984,
+        "ndcg@10": 0.2376,
+        "hit@10": 0.7466,
+        "precision@10": 0.16
+    },
+    {
+        "model": "UserKNN",
+        "knn_method": "user",
+        "k": 100,
+        "recall@10": 0.2442,
+        "mrr@10": 0.4834,
+        "ndcg@10": 0.2873,
+        "hit@10": 0.7805,
+        "precision@10": 0.1885
+    },
+    {
+        "model": "UserKNN",
+        "knn_method": "user",
+        "k": 500,
+        "recall@10": 0.2123,
+        "mrr@10": 0.4321,
+        "ndcg@10": 0.2472,
+        "hit@10": 0.7444,
+        "precision@10": 0.1619
+    }
+]
