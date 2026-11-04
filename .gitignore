@@ -1,15 +1,6 @@
-# Saved models
-/saved*
-*.pth
-
-.vscode/
-.idea/
+/recbole_env/
+/.agents/
+/.codex/
+/.aws/
+__pycache__/
 *.pyc
-*.log
-log_tensorboard
-saved/
-*.lprof
-*.egg-info/
-docs/build/
-wandb/*
-/ray_log*
