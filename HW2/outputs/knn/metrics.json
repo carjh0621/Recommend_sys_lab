@@ -1,0 +1,49 @@
+{
+  "users": 610,
+  "catalog_items": 8237,
+  "train_interactions": 64246,
+  "validation_interactions": 16375,
+  "validation_cold_item_interactions": 1235,
+  "split": "per-user last ceil(n * valid_ratio), keeping >=1 training interaction",
+  "feedback": "binary consumption: every observed rating is a positive",
+  "evaluation": "full trained catalog, seen items masked, binary NDCG@20",
+  "valid_ratio": 0.2,
+  "best": {
+    "k": 100,
+    "ndcg@20": 0.14375364678518898,
+    "recall@20": 0.15045384550984198,
+    "evaluated_users": 610,
+    "seconds": 1.8487553329905495
+  },
+  "results": [
+    {
+      "k": 20,
+      "ndcg@20": 0.1430997016401819,
+      "recall@20": 0.15290017225394778,
+      "evaluated_users": 610,
+      "seconds": 1.6746934010006953
+    },
+    {
+      "k": 50,
+      "ndcg@20": 0.14230627563637088,
+      "recall@20": 0.14902061010896173,
+      "evaluated_users": 610,
+      "seconds": 1.4116682879975997
+    },
+    {
+      "k": 100,
+      "ndcg@20": 0.14375364678518898,
+      "recall@20": 0.15045384550984198,
+      "evaluated_users": 610,
+      "seconds": 1.8487553329905495
+    },
+    {
+      "k": 200,
+      "ndcg@20": 0.14255380043826243,
+      "recall@20": 0.1464769971352896,
+      "evaluated_users": 610,
+      "seconds": 1.8129008669930045
+    }
+  ],
+  "public_leaderboard": null
+}

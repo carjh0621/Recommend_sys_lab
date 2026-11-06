@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 import json
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -128,4 +129,5 @@ def main():
     print(f"\nPlots successfully saved to: {plot_path}")
 
 if __name__ == "__main__":
+    os.chdir(Path(__file__).resolve().parent)
     main()

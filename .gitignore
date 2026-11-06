@@ -1,6 +1,15 @@
-/recbole_env/
+/HW1/recbole_env/
+.venv/
+venv/
 /.agents/
 /.codex/
 /.aws/
 __pycache__/
 *.pyc
+*.egg-info/
+.pytest_cache/
+/HW2/RS HW2-2.pdf
+/Project/RS Project.pdf
+sample_submission.csv
+test.csv
+train.csv

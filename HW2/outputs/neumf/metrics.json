@@ -1,0 +1,157 @@
+{
+  "users": 610,
+  "catalog_items": 8237,
+  "train_interactions": 64246,
+  "validation_interactions": 16375,
+  "validation_cold_item_interactions": 1235,
+  "split": "per-user last ceil(n * valid_ratio), keeping >=1 training interaction",
+  "feedback": "binary consumption: every observed rating is a positive",
+  "evaluation": "full trained catalog, seen items masked, binary NDCG@20",
+  "valid_ratio": 0.2,
+  "best": {
+    "epoch": 12,
+    "loss": 0.21510138387783664,
+    "ndcg@20": 0.12699671285224792,
+    "recall@20": 0.12384557755828232,
+    "evaluated_users": 610,
+    "seconds": 10.244554484990658
+  },
+  "results": [
+    {
+      "epoch": 1,
+      "loss": 0.425687523883555,
+      "ndcg@20": 0.09502223474718313,
+      "recall@20": 0.08693727802220433,
+      "evaluated_users": 610,
+      "seconds": 3.8244801120017655
+    },
+    {
+      "epoch": 2,
+      "loss": 0.33505393883951373,
+      "ndcg@20": 0.10052488216462369,
+      "recall@20": 0.08601220314114588,
+      "evaluated_users": 610,
+      "seconds": 3.884921071003191
+    },
+    {
+      "epoch": 3,
+      "loss": 0.3145281097871727,
+      "ndcg@20": 0.10261160543710855,
+      "recall@20": 0.08883849035116385,
+      "evaluated_users": 610,
+      "seconds": 4.045194957026979
+    },
+    {
+      "epoch": 4,
+      "loss": 0.2954394817001603,
+      "ndcg@20": 0.1036123220500759,
+      "recall@20": 0.08907237081918515,
+      "evaluated_users": 610,
+      "seconds": 3.9816951699904166
+    },
+    {
+      "epoch": 5,
+      "loss": 0.2835965890683336,
+      "ndcg@20": 0.10297145017338258,
+      "recall@20": 0.09175568175288996,
+      "evaluated_users": 610,
+      "seconds": 4.7928758850030135
+    },
+    {
+      "epoch": 6,
+      "loss": 0.27513805772274563,
+      "ndcg@20": 0.10630184646575055,
+      "recall@20": 0.09873377183514914,
+      "evaluated_users": 610,
+      "seconds": 4.492496347986162
+    },
+    {
+      "epoch": 7,
+      "loss": 0.2656130557691413,
+      "ndcg@20": 0.10914490061231086,
+      "recall@20": 0.09593497290444827,
+      "evaluated_users": 610,
+      "seconds": 5.630557962984312
+    },
+    {
+      "epoch": 8,
+      "loss": 0.25597683261771825,
+      "ndcg@20": 0.121640405010987,
+      "recall@20": 0.12065637134767952,
+      "evaluated_users": 610,
+      "seconds": 6.032795284001622
+    },
+    {
+      "epoch": 9,
+      "loss": 0.245417298471145,
+      "ndcg@20": 0.12313698884407345,
+      "recall@20": 0.11934720453509255,
+      "evaluated_users": 610,
+      "seconds": 6.717864217993338
+    },
+    {
+      "epoch": 10,
+      "loss": 0.23469060664798835,
+      "ndcg@20": 0.12622099007680115,
+      "recall@20": 0.1235019420949128,
+      "evaluated_users": 610,
+      "seconds": 6.970134508010233
+    },
+    {
+      "epoch": 11,
+      "loss": 0.22533012733475283,
+      "ndcg@20": 0.12432640102826593,
+      "recall@20": 0.12089775476056228,
+      "evaluated_users": 610,
+      "seconds": 8.096237101999577
+    },
+    {
+      "epoch": 12,
+      "loss": 0.21510138387783664,
+      "ndcg@20": 0.12699671285224792,
+      "recall@20": 0.12384557755828232,
+      "evaluated_users": 610,
+      "seconds": 10.244554484990658
+    },
+    {
+      "epoch": 13,
+      "loss": 0.2077538438385578,
+      "ndcg@20": 0.12589118194532045,
+      "recall@20": 0.12132562966820237,
+      "evaluated_users": 610,
+      "seconds": 10.316735873988364
+    },
+    {
+      "epoch": 14,
+      "loss": 0.19992097235379463,
+      "ndcg@20": 0.1257462767638332,
+      "recall@20": 0.12475748675970816,
+      "evaluated_users": 610,
+      "seconds": 11.682175611989805
+    },
+    {
+      "epoch": 15,
+      "loss": 0.1909613343118356,
+      "ndcg@20": 0.1264980145416087,
+      "recall@20": 0.124941177836617,
+      "evaluated_users": 610,
+      "seconds": 14.231282430991996
+    }
+  ],
+  "config": {
+    "data_dir": "/home/jaewon/Recommend_sys_lab",
+    "output_dir": "/home/jaewon/Recommend_sys_lab/HW2/outputs/neumf",
+    "valid_ratio": 0.2,
+    "epochs": 20,
+    "patience": 3,
+    "factors": 16,
+    "negatives": 4,
+    "batch_size": 1024,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "seed": 42,
+    "threads": 2,
+    "device": "cpu"
+  },
+  "public_leaderboard": null
+}

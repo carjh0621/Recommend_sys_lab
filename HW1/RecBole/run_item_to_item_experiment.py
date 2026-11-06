@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 import sys
 import json
 import pandas as pd
@@ -152,4 +153,5 @@ def main():
     render_table_image(df_clean, output_path="item_to_item_table.png")
 
 if __name__ == "__main__":
+    os.chdir(Path(__file__).resolve().parent)
     main()
