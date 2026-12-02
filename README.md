@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | `HW1/` | RecBole 기반 KNN, BPR, SLIM, EASE 실험과 결과 | [HW1 설치 및 실행](#hw1) |
 | `HW2/` | ItemKNN·NeuMF 학습, 검증, Top-20 추천 | [HW2 README](HW2/README.md) |
-| `Project/` | 추천 성능 고도화 프로젝트 | [Project README](Project/README.md) |
+| `Project/` | EASE·SASRec·ItemKNN 순위 결합으로 Top-20 추천 | [Project README](Project/README.md) |
 
 ## 설치 및 실행
 
@@ -18,7 +18,7 @@ cd Recommend_sys_lab
 ```
 
 HW1은 포함된 RecBole 소스와 NumPy 1.x를 사용하며, HW2는 RecBole 없이 실행한다.
-두 과제의 의존성을 분리하기 위해 `HW1/recbole_env`, `HW2/.venv`를 각각 사용한다.
+실행 환경은 `HW1/recbole_env`, `HW2/.venv`, `Project/.venv`로 각각 관리한다.
 가상환경은 Git에 포함하지 않으며 각 과제의 의존성 파일로 새로 설치한다.
 환경을 바꿀 때는 활성화된 환경에서 `deactivate`를 실행한 뒤 다른 환경을 활성화한다.
 
@@ -55,6 +55,12 @@ RecBole 자체의 사용법은 [포함된 README](HW1/RecBole/README.md)를 참�
 
 [HW2 README](HW2/README.md)의 설치·실행 안내를 따른다.
 의존성은 `HW2/requirements.txt`로 설치한다.
+
+### Project
+
+[Project README](Project/README.md)의 설치·실행 안내를 따른다.
+`Project/.venv`와 `Project/requirements.txt`로 독립된 환경을 구성한다.
+실험 설정과 검증 결과는 [결과 기록](Project/outputs/exploratory_rank/historical_result.json)에서 확인할 수 있다.
 
 ## 데이터 및 결과
 

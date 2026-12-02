@@ -62,10 +62,10 @@ python HW2/run_neumf.py
 최종 추천에서는 전체 학습 데이터의 소비 이력을 제외한다.
 `submission.csv`는 `id,recommendations` 형식이며, movieId 20개를 추천 순서대로 공백으로 연결한다.
 
-기본 설정으로 실행한 로컬 검증 결과는 다음과 같다. Kaggle 공개 점수와는 별개다.
+실험 결과는 다음과 같다. 로컬 검증과 Kaggle 공개 점수는 평가 대상이 다르다.
 
-| 모델 | 선택된 설정 | NDCG@20 |
-| --- | --- | --- |
-| ItemKNN | k=100 | 0.143754 |
-| NeuMF | epoch=12, seed=42 | 0.126997 |
+| 모델 | 선택된 설정 | 로컬 NDCG@20 | Kaggle Public Score |
+| --- | --- | --- | --- |
+| ItemKNN | k=100 | 0.143754 | 0.10309 |
+| NeuMF | epoch=12, seed=42 | 0.126997 | 0.09014 |
 

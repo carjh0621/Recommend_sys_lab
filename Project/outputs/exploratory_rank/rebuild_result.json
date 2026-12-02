@@ -1,0 +1,9 @@
+{
+  "csv": "submission_exploratory_rank.csv",
+  "sha256": "9b7ddc2cbf5d65818cbd61ce5c31cf2ee07e9f3d904174ff5f4003f896b3878e",
+  "historical_sha256": "9b7ddc2cbf5d65818cbd61ce5c31cf2ee07e9f3d904174ff5f4003f896b3878e",
+  "exact_historical_csv": true,
+  "users": 588,
+  "items_per_user": 20,
+  "unique_recommended_items": 860
+}

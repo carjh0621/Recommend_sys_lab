@@ -1,0 +1,32 @@
+{
+  "experiment": "exploratory_rank",
+  "source": "Recovered historical experiment records",
+  "models": {
+    "ease": {"ridge": 100, "interaction_weight": "rating / 5"},
+    "sasrec": {"implementation": "project PyTorch", "epoch": 40, "history": 50, "dimension": 64, "layers": 2, "attention_heads": 2, "dropout": 0.3, "optimizer": "AdamW", "learning_rate": 0.001, "batch": 64, "loss": "cross_entropy", "seed": 42},
+    "itemknn": {"neighbors": 100, "interaction_weight": "exponential of centered rating"}
+  },
+  "fusion": {
+    "model_order": ["ease", "sasrec", "itemknn"],
+    "rank_score": "1 / (60 + rank)",
+    "original_weights": [0.675, 0.225, 0.1],
+    "updated_weights": [0.6096774193548387, 0.3, 0.09032258064516129],
+    "itemknn_history_threshold": 50,
+    "itemknn_factor_below_threshold": 0.5,
+    "itemknn_factor_at_or_above_threshold": 1.5,
+    "renormalize_weights_after_adjustment": true
+  },
+  "historical_ndcg_at_20": {
+    "temporal": {"original_weights": 0.1538619935093868, "updated_weights": 0.16175556056531876},
+    "rolling": {"original_weights": 0.1511122869462315, "updated_weights": 0.15749752642777903},
+    "random": {"original_weights": 0.283205104761663, "updated_weights": 0.26686264830199236},
+    "public_leaderboard_user_reported": {"original_weights": 0.14261, "updated_weights": 0.1445}
+  },
+  "historical_submission": {
+    "filename": "submission_exploratory_rank.csv",
+    "sha256": "9b7ddc2cbf5d65818cbd61ce5c31cf2ee07e9f3d904174ff5f4003f896b3878e",
+    "rows": 588,
+    "items_per_row": 20,
+    "unique_recommended_items": 860
+  }
+}
